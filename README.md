@@ -8,7 +8,6 @@
 
 **Draw your land. Sense its health. Plan your harvest. All in one place.**
 
-[![NextStep Hacks 2026](https://img.shields.io/badge/NextStep_Hacks_2026-Earth_Forward-D9B84C?style=for-the-badge&labelColor=1C2A24)](https://github.com/theyapguard/AgriSense)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6FC78F?style=for-the-badge&labelColor=1C2A24)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-6FC78F?style=for-the-badge&labelColor=1C2A24)](https://github.com/theyapguard/AgriSense/issues)
 
@@ -290,7 +289,7 @@ Open `http://localhost:5173` → draw a field → get your plan.
 
 ---
 
-## 🌱 Impact — aligned with **Earth Forward**
+## 🌱 Impact
 
 | UN SDG | How AgriSense helps |
 |--------|---------------------|
@@ -303,11 +302,9 @@ AgriSense puts satellite intelligence in the hands of the people who need it mos
 
 ---
 
-## 🏆 Built for NextStep Hacks 2026
+## 👨‍💻 Built by Muhammad Mujtaba
 
-**Theme:** Earth Forward 🌍
-**Challenge:** sustainable agriculture + climate resilience through technology
-**Stack:** React · TypeScript · Google Earth Engine · Gemini 2.5 Pro · Mapbox · Supabase
+AgriSense is designed, developed, and maintained by **Muhammad Mujtaba**.
 
 ---
 
